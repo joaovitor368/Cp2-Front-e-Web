@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Mesa japonesa com sushi">
+  <defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#21120f"/><stop offset=".55" stop-color="#563026"/><stop offset="1" stop-color="#111"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000" flood-opacity=".35"/></filter></defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect y="650" width="1600" height="250" fill="#2a1712"/>
+  <circle cx="1240" cy="160" r="150" fill="#b9272f" opacity=".65"/>
+  <circle cx="1270" cy="160" r="115" fill="#21120f" opacity=".55"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="780" cy="590" rx="485" ry="150" fill="#0f0c0b"/>
+    <ellipse cx="780" cy="560" rx="485" ry="150" fill="#f7efe4"/>
+    <ellipse cx="780" cy="560" rx="420" ry="105" fill="#e9d4bd"/>
+    <g transform="translate(420 455)">
+      <g><ellipse cx="0" cy="80" rx="82" ry="45" fill="#1d1d1d"/><ellipse cx="0" cy="62" rx="76" ry="42" fill="#fffaf4"/><rect x="-48" y="31" width="96" height="58" rx="29" fill="#ef7d66"/><circle cx="0" cy="60" r="20" fill="#f7c9a8"/></g>
+      <g transform="translate(170 20)"><ellipse cx="0" cy="80" rx="82" ry="45" fill="#1d1d1d"/><ellipse cx="0" cy="62" rx="76" ry="42" fill="#fffaf4"/><rect x="-48" y="31" width="96" height="58" rx="29" fill="#e84f43"/><circle cx="0" cy="60" r="20" fill="#ffd36b"/></g>
+      <g transform="translate(340 -5)"><ellipse cx="0" cy="80" rx="82" ry="45" fill="#1d1d1d"/><ellipse cx="0" cy="62" rx="76" ry="42" fill="#fffaf4"/><rect x="-48" y="31" width="96" height="58" rx="29" fill="#1f6f5b"/><circle cx="0" cy="60" r="20" fill="#ef7d66"/></g>
+      <g transform="translate(510 30)"><ellipse cx="0" cy="80" rx="82" ry="45" fill="#1d1d1d"/><ellipse cx="0" cy="62" rx="76" ry="42" fill="#fffaf4"/><rect x="-48" y="31" width="96" height="58" rx="29" fill="#f0a742"/><circle cx="0" cy="60" r="20" fill="#1f6f5b"/></g>
+    </g>
+  </g>
+  <path d="M1040 500c120-150 226-162 308-118" fill="none" stroke="#d99b35" stroke-width="16" stroke-linecap="round" opacity=".55"/>
+</svg>

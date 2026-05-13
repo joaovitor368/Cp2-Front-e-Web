@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Logo Sakura House">
+  <rect width="600" height="600" fill="#fffaf4"/>
+  <circle cx="300" cy="300" r="210" fill="#b9272f"/>
+  <circle cx="300" cy="300" r="162" fill="#fffaf4"/>
+  <path d="M300 142c31 51 28 96 0 133-28-37-31-82 0-133Zm0 316c-31-51-28-96 0-133 28 37 31 82 0 133ZM142 300c51-31 96-28 133 0-37 28-82 31-133 0Zm316 0c-51 31-96 28-133 0 37-28 82-31 133 0Z" fill="#b9272f"/>
+  <text x="300" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#1f1a17">SH</text>
+</svg>
